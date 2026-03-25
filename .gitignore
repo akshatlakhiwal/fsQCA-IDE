@@ -1,0 +1,12 @@
+# Portable runtimes (large; each user runs Setup runtimes.ps1 and Copy R to tools.bat locally)
+tools/python/
+tools/R/
+
+# User-generated: runs, uploaded data, recent operations (paths are machine-specific)
+runs/
+recent_operations.json
+data/*.csv
+
+# OS / editor noise
+desktop.ini
+**/.DS_Store

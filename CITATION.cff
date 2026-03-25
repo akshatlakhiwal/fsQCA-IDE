@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: fsQCA IDE
+message: >-
+  If you use this software, please cite it using the metadata below.
+  Replace the repository URL with your public GitHub repository when published.
+type: software
+authors:
+  - family-names: Lakhiwal
+    given-names: Akshat
+license: MIT
+year: 2026
+repository-code: "https://github.com/YOUR_USERNAME/fsQCA"
+abstract: >-
+  Local desktop application for fuzzy-set Qualitative Comparative Analysis (fsQCA)
+  using R's QCA package, with a Dash-based IDE.
+keywords:
+  - fsQCA
+  - QCA
+  - qualitative comparative analysis
+  - fuzzy sets

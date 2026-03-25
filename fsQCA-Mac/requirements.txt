@@ -1,0 +1,11 @@
+# Python packages (install with: pip install -r requirements.txt)
+# R is also required for truth tables and QCA: R 3.6+, packages QCA and jsonlite.
+# Install R packages once with: Rscript engine/install_r_packages.R
+
+dash>=2.14.0
+dash-bootstrap-components>=1.5.0
+pandas>=2.0.0
+numpy>=1.20.0
+scikit-learn>=1.0.0
+scipy>=1.7.0
+plotly>=5.0.0
